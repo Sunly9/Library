@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>图书馆管理系统</title>
+    <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" th:href="@{/css/style.css}">
+    <style>
+        body { padding-top: 50px; }
+        .container { max-width: 1200px; }
+        .panel { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="/">图书馆管理系统</a>
+            </div>
+            <div class="collapse navbar-collapse">
+                <ul class="nav navbar-nav">
+                    <li><a href="/books">图书管理</a></li>
+                    <li><a href="/readers">读者管理</a></li>
+                    <li><a href="/borrow/records">借阅管理</a></li>
+                    <li><a href="/borrow/add">图书借阅</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <div class="container">
+        <div class="jumbotron">
+            <h1>欢迎使用图书馆管理系统</h1>
+            <p>全中文化操作界面，支持图书、读者、借阅全流程管理</p>
+            <p><a class="btn btn-primary btn-lg" href="/books" role="button">进入图书管理</a></p>
+        </div>
+    </div>
+
+    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>

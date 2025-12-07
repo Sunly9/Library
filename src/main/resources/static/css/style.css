@@ -1,0 +1,218 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "微软雅黑", Arial, sans-serif; /* 中文首选微软雅黑 */
+    font-size: 14px;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+/* 容器样式 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* 导航栏增强 */
+.navbar-inverse {
+    background-color: #2c3e50;
+    border-color: #2c3e50;
+}
+
+.navbar-inverse .navbar-brand {
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar-inverse .navbar-nav>li>a {
+    color: #ecf0f1;
+}
+
+.navbar-inverse .navbar-nav>li>a:hover {
+    color: #3498db;
+    background-color: transparent;
+}
+
+/* 按钮样式优化 */
+.btn {
+    border-radius: 2px;
+    font-size: 14px;
+    padding: 6px 12px;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border-color: #2980b9;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #1f6391;
+}
+
+.btn-success {
+    background-color: #2ecc71;
+    border-color: #27ae60;
+}
+
+.btn-success:hover {
+    background-color: #27ae60;
+    border-color: #1e8449;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    border-color: #c0392b;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+    border-color: #a43022;
+}
+
+.btn-info {
+    background-color: #1abc9c;
+    border-color: #16a085;
+}
+
+.btn-info:hover {
+    background-color: #16a085;
+    border-color: #138d75;
+}
+
+/* 表格样式优化 */
+.table {
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.table th {
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+    border-bottom: none;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-hover>tbody>tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* 表单样式优化 */
+.form-control {
+    border-radius: 2px;
+    border: 1px solid #ddd;
+    padding: 6px 12px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* 提示信息样式 */
+.alert {
+    border-radius: 2px;
+    border: none;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.alert-success {
+    background-color: #dff0d8;
+    color: #3c763d;
+}
+
+.alert-danger {
+    background-color: #f2dede;
+    color: #a94442;
+}
+
+/* 卡片/面板样式 */
+.panel {
+    border: none;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-radius: 2px;
+}
+
+.panel-heading {
+    background-color: #2c3e50;
+    color: #fff;
+    border-radius: 2px 2px 0 0;
+    padding: 10px 15px;
+    border-bottom: none;
+}
+
+/* 模态框样式 */
+.modal-content {
+    border-radius: 2px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background-color: #2c3e50;
+    color: #fff;
+    border-bottom: none;
+    padding: 10px 15px;
+}
+
+.modal-title {
+    font-size: 16px;
+}
+
+.modal-footer {
+    border-top: none;
+    padding: 10px 15px;
+}
+
+/* 响应式适配 */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    .table-responsive {
+        overflow-x: auto;
+    }
+}
+
+/* 首页轮播/欢迎区样式 */
+.jumbotron {
+    background-color: #3498db;
+    color: #fff;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.jumbotron h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.jumbotron p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 搜索框样式 */
+.form-inline .form-group {
+    margin-right: 10px;
+}
